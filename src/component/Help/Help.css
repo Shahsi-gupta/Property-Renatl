@@ -1,0 +1,52 @@
+.help {
+  width: 100%;
+  height: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  background-color: white;
+  margin-top: 150px;
+}
+
+.help form {
+  width: 70%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.help-title {
+  font-size: 40px;
+  font-weight: 400;
+  color: black;
+}
+
+.help .list {
+  width: 100%;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  flex-direction: column;
+  margin-top: 10px;
+}
+
+.help .list label {
+  font-size: 20px;
+  font-weight: 400;
+  color: black;
+}
+
+.help .list input {
+  width: 90%;
+  height: 35px;
+  outline: none;
+  padding-left: 10px;
+  font-size: 18px;
+  border: 1px solid rgb(163, 135, 135);
+  border-radius: 10px;
+  margin-top: 10px;
+}
